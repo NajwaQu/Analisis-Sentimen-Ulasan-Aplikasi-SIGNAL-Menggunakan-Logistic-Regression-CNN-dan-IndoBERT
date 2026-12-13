@@ -26,16 +26,6 @@ Metrik utama: F1-macro. Metrik lain: accuracy, precision, recall, ROC-AUC, waktu
 - **Kolom:** `content` (teks ulasan), `sentiment` (0 = negatif, 1 = positif).
 - **Pelabelan:** otomatis dari rating bintang (1-3 = negatif, 4-5 = positif). Label tidak diperiksa manual, sehingga bisa ada ketidaksesuaian antara teks dan label.
 
-## Struktur repositori
-
-```
-.
-├── ML_KLP_8_UAS_LR_CNN_IndoBERT_FINAL_v2.ipynb   # notebook utama (output tersimpan)
-├── requirements.txt                              # versi library
-├── label_signal.csv                              # dataset
-└── README.md
-```
-
 ## Cara menjalankan
 
 Disarankan di Google Colab dengan GPU (Runtime > Change runtime type > GPU).
