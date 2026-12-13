@@ -68,7 +68,7 @@ IndoBERT unggul secara nominal. Uji McNemar (exact, koreksi Bonferroni) menunjuk
 - Setiap model dilatih satu kali dengan satu seed.
 - Ruang tuning CNN dan IndoBERT kecil; epoch IndoBERT dibatasi maksimal 3.
 - Label berasal dari rating, bukan penilaian manual.
-- Hanya dua kelas (tanpa netral).
+- Hanya dua kelas (negatif dan positif).
 
 ## Referensi utama
 
